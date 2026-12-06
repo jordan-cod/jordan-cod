@@ -1,6 +1,6 @@
 ### Hi, I'm Gabriel 👋
 
-FullStack software engineer in Belo Horizonte, Brazil. I work at [Novah](https://novah.ai), building AI agents that sell and support customers on WhatsApp. Outside of work, I build tools I use myself.
+FullStack software engineer in Belo Horizonte, Brazil. I work at [Novah](https://novah.ai), building AI agents that sell and support customers across channels. Outside of work, I build tools I use myself.
 
 **Projects**
 
